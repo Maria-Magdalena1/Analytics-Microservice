@@ -23,4 +23,3 @@ jobs:
 
       - name: Build and test microservice
         run: mvn clean test
-```
